@@ -6,3 +6,6 @@ Q2: What field could data science be applied to? Give an Example.
 
 Answer: Data science could be applied to the medical field via bioinformatics or computational biology.
 
+Q3: What is the difference between Merging and Rebasing?
+
+Answer: Merging combines two branches and rebasing reapplies your changes to the top of the latest commit for your current branch.
