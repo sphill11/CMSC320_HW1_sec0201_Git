@@ -9,3 +9,7 @@ Answer: Data science could be applied to the medical field via bioinformatics or
 Q3: What is the difference between Merging and Rebasing?
 
 Answer: Merging combines two branches and rebasing reapplies your changes to the top of the latest commit for your current branch.
+
+Q4: What are you looking forward to this semester?
+
+Answer: I look forward to learning about how the machine learning side of data science.
